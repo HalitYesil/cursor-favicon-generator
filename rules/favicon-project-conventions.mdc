@@ -1,0 +1,17 @@
+---
+description: Where to place favicon files by project type (public, static, app, assets)
+alwaysApply: false
+globs: ["**/*.html", "**/app/**", "**/public/**", "**/static/**"]
+---
+
+# Favicon project conventions
+
+Place favicon files where the project serves static assets from:
+
+- **Generic / Vite / CRA:** `public/` at project root. Reference as `/favicon.ico`, `/apple-touch-icon.png`, etc.
+- **Next.js (Pages):** `public/` at root. Same as above.
+- **Next.js (App Router):** `app/favicon.ico` (or `app/icon.png`) for the root icon; or keep in `public/` and link explicitly.
+- **Static site (e.g. Eleventy, Hugo):** Usually `static/` or `public/`; paths depend on build output.
+- **Other frameworks:** Prefer a single `public/` or `static/` or `assets/` folder and use root-relative paths in HTML.
+
+When generating favicons, ask the user for the project root and choose the appropriate output directory (e.g. `public/`, `static/`) so links like `/favicon.ico` resolve correctly.

@@ -1,0 +1,12 @@
+{
+  "name": "cursor-favicon-generator",
+  "version": "1.0.0",
+  "description": "Generate favicons and icon sets from a source image, add HTML links, and check PWA setup.",
+  "author": {
+    "name": "Halit Yesil"
+  },
+  "homepage": "https://github.com/HalitYesil/cursor-favicon-generator",
+  "repository": "https://github.com/HalitYesil/cursor-favicon-generator",
+  "keywords": ["favicon", "icon", "generator", "pwa", "cursor-plugin"],
+  "logo": "assets/logo.svg"
+}

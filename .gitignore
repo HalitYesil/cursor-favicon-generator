@@ -1,0 +1,22 @@
+# Workspace-specific: plans and context (do not commit)
+context/
+
+# Cursor workspace data
+.cursor/
+
+# Dependencies
+node_modules/
+scripts/node_modules/
+
+# Environment
+.env
+.env.*
+
+# Logs and OS
+*.log
+.DS_Store
+Thumbs.db
+
+# Optional: script output (generated favicons during development)
+favicons/
+public/favicon*

@@ -1,0 +1,36 @@
+---
+description: Favicon best practices — standard sizes, formats, HTML link tags, and cache busting
+alwaysApply: false
+globs: ["**/*.html", "**/manifest.json", "**/site.webmanifest"]
+---
+
+# Favicon best practices
+
+When adding or reviewing favicons and icon references:
+
+## Standard sizes
+
+- **Classic favicon:** 16×16, 32×32, 48×48 (PNG or combined in ICO).
+- **Apple touch icon:** 180×180 PNG (`apple-touch-icon.png`).
+- **PWA / Web App Manifest:** 192×192 and 512×512 PNG; maskable variants if needed.
+
+## Formats
+
+- **ICO:** Single file with multiple sizes (16, 32, 48). Good for broad browser support; use for `favicon.ico`.
+- **PNG:** Preferred for sized icons (e.g. `favicon-32x32.png`, `apple-touch-icon.png`). Use `sizes` in `<link>`.
+- **SVG:** Optional; single vector favicon. Use `<link rel="icon" type="image/svg+xml" href="...">`. Not all environments support it.
+
+## HTML link tags
+
+- `favicon.ico`: `<link rel="icon" href="/favicon.ico" sizes="any">` (or omit sizes).
+- PNG with size: `<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">`.
+- Apple touch: `<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">`.
+- Paths: Prefer root-relative (e.g. `/favicon.ico`) or base-relative; ensure they match where files are served from.
+
+## Cache busting
+
+If you change the favicon and browsers still show the old one, add a query string to the href (e.g. `?v=2`) or ensure correct cache headers. Avoid unnecessary query strings once stable.
+
+## Accessibility
+
+Favicons are decorative; they should not be the only way to convey important information. No need for alt text on the favicon link itself.
